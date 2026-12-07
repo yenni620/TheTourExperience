@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Tour Experience — Fan-Made Tour &amp; Merch Concept</title>
+  <meta name="description" content="Independent fan-made concept: tour dates, exclusive merch requests and ticket requests. Not affiliated with Olivia Rodrigo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <p class="bar-pink"><a href="#merch">browse the collection</a> • <a href="#tickets">request tickets</a></p>
+  <p class="bar-black">30% off selected products. Discount applied at checkout</p>
+  <p class="bar-note">Order by 12pm GMT on 14th Dec for best chance of standard delivery by 24th Dec. UK orders only.</p>
+
+  <header class="site-header">
+    <div class="head-bar">
+      <button class="burger" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <a href="#home" class="logo" aria-label="Fan tour concept, home">olivia rodrigo</a>
+      <a href="#merchRequest" class="bag" aria-label="My merch request">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 7h14l-1 13H6L5 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="bag-count" id="cartCount">0</span>
+      </a>
+    </div>
+    <nav id="siteNav" class="menu" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home" data-section="home">HOME</a></li>
+        <li><a href="#tour" data-section="tour">TOUR DATES</a></li>
+        <li><a href="#merch" data-section="merch">EXCLUSIVE MERCH</a></li>
+        <li><a href="#tickets" data-section="tickets">TICKET REQUEST</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="notice" id="notice" aria-label="Fan-made notice">
+    <h2>Are you ready for The Tour Experience?</h2>
+    <p>would you like to see the tour dates?</p>
+    <div class="btn-row">
+      <a href="#tour" class="pill">TAKE ME THERE</a>
+      <button type="button" class="pill" id="noticeClose">STAY HERE</button>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <section id="home" class="hero grain">
+      <span class="flower f1" aria-hidden="true"></span><span class="flower f2 lt" aria-hidden="true"></span><span class="flower f3" aria-hidden="true"></span>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>THE TOUR<br>EXPERIENCE</h1>
+          <p class="lead">Experience the music. Own the memories.</p>
+          <div class="btn-row">
+            <a href="#tour" class="pill">EXPLORE TOUR DATES</a>
+            <a href="#merch" class="pill pill-crimson">SHOP EXCLUSIVE MERCH</a>
+          </div>
+          <p class="guests">More dates to be announced</p>
+        </div>
+        <figure class="hero-photo has-img"><img src="./images/hero.jpg" alt="Woman in a pink sequined dress and tiara holding a bouquet of roses" width="640" height="800"></figure>
+      </div>
+    </section>
+    <div class="stitch" aria-hidden="true"></div>
+
+    <section id="tour" class="section grain">
+      <span class="flower f4 lt" aria-hidden="true"></span><span class="flower f5" aria-hidden="true"></span>
+      <div class="wrap">
+        <h2 class="h-mono">tour dates</h2>
+        <ol class="shows">
+          <li class="show" data-id="la" data-city="Los Angeles" data-country="United States" data-date="2027-03-12">
+            <div><time datetime="2027-03-12">MAR 12, 2027</time><p>Velvet Stage Arena</p><p class="sub">Special guest TBA</p></div>
+            <p class="city">Los Angeles, United States</p>
+            <button type="button" class="pill select-show">SELECT THIS SHOW</button>
+          </li>
+          <li class="show" data-id="toronto" data-city="Toronto" data-country="Canada" data-date="2027-03-26">
+            <div><time datetime="2027-03-26">MAR 26, 2027</time><p>Lavender Hall</p><p class="sub">Sold Out With special guest Devon Again</p></div>
+            <p class="city">Toronto, Canada</p>
+            <button type="button" class="pill select-show">SELECT THIS SHOW</button>
+          </li>
+          <li class="show" data-id="london" data-city="London" data-country="United Kingdom" data-date="2027-04-09">
+            <div><time datetime="2027-04-09">APR 9, 2027</time><p>Midnight Dome</p><p class="sub">Special guest TBA</p></div>
+            <p class="city">London, United Kingdom</p>
+            <button type="button" class="pill select-show">SELECT THIS SHOW</button>
+          </li>
+          <li class="show" data-id="manila" data-city="Manila" data-country="Philippines" data-date="2027-05-14">
+            <div><time datetime="2027-05-14">MAY 14, 2027</time><p>Pink Moon Coliseum</p><p class="sub">Special guest TBA</p></div>
+            <p class="city">Manila, Philippines</p>
+            <button type="button" class="pill select-show">SELECT THIS SHOW</button>
+          </li>
+          <li class="show" data-id="sydney" data-city="Sydney" data-country="Australia" data-date="2027-06-04">
+            <div><time datetime="2027-06-04">JUN 4, 2027</time><p>Harbour Lights Stadium</p><p class="sub">Special guest TBA</p></div>
+            <p class="city">Sydney, Australia</p>
+            <button type="button" class="pill select-show">SELECT THIS SHOW</button>
+          </li>
+          <li class="show" data-id="tokyo" data-city="Tokyo" data-country="Japan" data-date="2027-06-18">
+            <div><time datetime="2027-06-18">JUN 18, 2027</time><p>Neon Star Hall</p><p class="sub">Special guest TBA</p></div>
+            <p class="city">Tokyo, Japan</p>
+            <button type="button" class="pill select-show">SELECT THIS SHOW</button>
+          </li>
+        </ol>
+        <p class="center"><a href="#tickets" class="pill pill-crimson">request tickets</a></p>
+      </div>
+    </section>
+    <div class="stitch" aria-hidden="true"></div>
+
+    <section id="merch" class="section grain">
+      <span class="flower f6" aria-hidden="true"></span><span class="flower f7 lt" aria-hidden="true"></span>
+      <div class="wrap">
+        <h2 class="h-mono">shop exclusive tour merch now</h2>
+
+        <div class="carousel">
+          <button type="button" class="arrow prev" id="prevBtn" aria-label="Previous products">‹</button>
+          <ul class="track" id="track">
+            <li class="product" data-id="tee" data-name="GUTS Tour Graphic Tee" data-price="35">
+              <div class="paper"><span class="tag">TOUR EXCLUSIVE</span><div class="photo has-img"><img src="./images/tee.jpg" alt="Cream graphic tour t-shirt lying on a purple background with star confetti" width="600" height="800" loading="lazy"></div></div>
+              <p class="cat">Apparel</p><h3>GUTS Tour Graphic Tee</h3><p class="price">$35</p>
+              <p class="blurb">Tour-inspired graphic T-shirt featuring bold promotional artwork.</p>
+              <button type="button" class="pill pill-crimson request-btn">REQUEST ITEM</button>
+            </li>
+            <li class="product" data-id="hoodie" data-name="SOUR Era Oversized Hoodie" data-price="65">
+              <div class="paper"><span class="tag">LIMITED EDITION</span><div class="photo has-img"><img src="./images/hoodie.jpg" alt="Purple hoodie decorated with hand-made patches" width="600" height="800" loading="lazy"></div></div>
+              <p class="cat">Apparel</p><h3>SOUR Era Oversized Hoodie</h3><p class="price">$65</p>
+              <p class="blurb">Comfortable oversized hoodie with a vintage-inspired design.</p>
+              <button type="button" class="pill pill-crimson request-btn">REQUEST ITEM</button>
+            </li>
+            <li class="product" data-id="poster" data-name="GUTS World Tour Poster" data-price="20">
+              <div class="paper"><span class="tag">LIMITED EDITION</span><div class="photo has-img"><img src="./images/poster.jpg" alt="Tour poster with large lettering and a standing figure" width="600" height="800" loading="lazy"></div></div>
+              <p class="cat">Collectibles</p><h3>GUTS World Tour Poster</h3><p class="price">$20</p>
+              <p class="blurb">Limited-edition style concert poster featuring tour-inspired artwork.</p>
+              <button type="button" class="pill pill-crimson request-btn">REQUEST ITEM</button>
+            </li>
+            <li class="product" data-id="tote" data-name="Olivia Rodrigo Tour Tote Bag" data-price="25">
+              <div class="paper"><span class="tag">TOUR EXCLUSIVE</span><div class="photo has-img"><img src="./images/tote.jpg" alt="Clear tote bag with tour lettering and star confetti" width="600" height="800" loading="lazy"></div></div>
+              <p class="cat">Accessories</p><h3>Olivia Rodrigo Tour Tote Bag</h3><p class="price">$25</p>
+              <p class="blurb">Everyday canvas tote with tour-inspired graphics.</p>
+              <button type="button" class="pill pill-crimson request-btn">REQUEST ITEM</button>
+            </li>
+            <li class="product" data-id="set" data-name="Exclusive Tour Accessories Set" data-price="18">
+              <div class="paper"><span class="tag">TOUR EXCLUSIVE</span><div class="photo has-img"><img src="./images/accessories.jpg" alt="Card of earrings with hearts, butterflies and star charms" width="600" height="800" loading="lazy"></div></div>
+              <p class="cat">Accessories</p><h3>Exclusive Tour Accessories Set</h3><p class="price">$18</p>
+              <p class="blurb">A collectible-inspired set featuring themed accessories such as stickers, pins, and keychains.</p>
+              <button type="button" class="pill pill-crimson request-btn">REQUEST ITEM</button>
+            </li>
+          </ul>
+          <button type="button" class="arrow next" id="nextBtn" aria-label="Next products">›</button>
+        </div>
+
+        <div class="req-card" id="merchRequest">
+          <h3 class="h-mono dark">merch request form</h3>
+          <p class="demo-note pinknote">Pick an item and a quantity (up to 5 per item), add it to your request, then enter your details and send.</p>
+          <div id="merchError" class="message error" role="alert" aria-live="assertive" hidden></div>
+          <div class="panel-grid">
+            <form id="merchForm" novalidate>
+              <div class="field"><label for="mName">Full Name</label><input type="text" id="mName" autocomplete="name" required></div>
+              <div class="field"><label for="mEmail">Email Address</label><input type="email" id="mEmail" autocomplete="email" required></div>
+              <div class="field"><label for="mProduct">Selected Merchandise</label>
+                <select id="mProduct" required><option value="">Please Select</option></select></div>
+              <div class="field"><label for="mQty">Quantity (1 to 5 per item)</label>
+                <div class="qty">
+                  <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+                  <input type="number" id="mQty" min="1" max="5" step="1" value="1" required>
+                  <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+                </div></div>
+              <button type="button" id="addItemBtn" class="pill">ADD TO MY REQUEST</button>
+              <div class="field top"><label for="mNotes">Additional Notes (optional)</label><textarea id="mNotes" rows="3" placeholder="Sizes, colors, questions..."></textarea></div>
+              <button type="submit" class="submit">SEND MERCH REQUEST</button>
+            </form>
+            <aside class="sum" aria-labelledby="sumTitle">
+              <h4 id="sumTitle">my request</h4>
+              <ul id="requestList"></ul>
+              <p class="total">estimated total: <strong id="requestTotal">$0.00</strong></p>
+            </aside>
+          </div>
+          <div id="merchSuccess" class="message success" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+    <div class="stitch" aria-hidden="true"></div>
+
+    <section id="tickets" class="tickets">
+      <div class="wrap">
+        <h2 class="h-mono dark">ticket request</h2>
+        <p class="demo-note pinknote">Choose a concert, enter how many tickets you need (up to 4), and pick a ticket category.</p>
+        <div id="ticketError" class="message error" role="alert" aria-live="assertive" hidden></div>
+        <div class="ticket-grid">
+          <div>
+            <form id="ticketForm" novalidate>
+              <div class="field"><label for="tName">Full Name</label><input type="text" id="tName" autocomplete="name" required></div>
+              <div class="field"><label for="tEmail">Email Address</label><input type="email" id="tEmail" autocomplete="email" required></div>
+              <div class="field"><label for="tShow">Selected Concert</label>
+                <select id="tShow" required><option value="">Please Select</option></select></div>
+              <div class="field"><label for="tQty">Number of Tickets (1 to 4)</label>
+                <input type="number" id="tQty" min="1" max="4" step="1" required></div>
+              <fieldset class="field">
+                <legend>Preferred Ticket Category</legend>
+                <div class="choices">
+                  <div><input type="radio" id="catGA" name="category" value="General Admission"><label for="catGA">General Admission</label></div>
+                  <div><input type="radio" id="catVIP" name="category" value="VIP"><label for="catVIP">VIP</label></div>
+                  <div><input type="radio" id="catPrem" name="category" value="Premium"><label for="catPrem">Premium</label></div>
+                </div>
+              </fieldset>
+              <button type="submit" class="submit">SUBMIT TICKET REQUEST</button>
+            </form>
+            <div id="ticketSuccess" class="message success" role="status" aria-live="polite" hidden></div>
+          </div>
+          <figure class="hero-photo has-img"><img src="./images/tickets.jpg" alt="Black and white portrait of a woman making rock-on hand signs" width="640" height="800" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <ul class="foot-links">
+      <li><a href="#home">home</a></li><li><a href="#tour">tour dates</a></li><li><a href="#merch">exclusive merch</a></li><li><a href="#tickets">ticket request</a></li>
+    </ul>
+    <p class="tiny">&copy; 2026 The Tour Experience.</p>
+  </footer>
+
+</body>
+</html>
